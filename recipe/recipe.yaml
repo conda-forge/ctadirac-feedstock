@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: 3.3.1
+  version: "3.4.0"
   python_min: '3.12'
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/c/ctadirac/ctadirac-${{ version }}.tar.gz
-  sha256: dcb5e2195ce0f5b68770663fb71b3e6139cc2d8d667550916ff0c2d54a71338a
+  sha256: cf59ba3b6b6c5a72c887c2992bb5b9eab0b91f105f3fcf0e042d7f97918289c4
 
 build:
   number: 0
