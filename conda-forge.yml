@@ -7,6 +7,6 @@ conda_build:
 conda_forge_output_validation: true
 
 bot:
-  inspection: update-grayskull  # enable updating scripts and dependencies automatically
+  inspection: update            # enable updating scripts and dependencies automatically
   abi_migration_branches:
-    - "v2.x"
+  - v2.x
